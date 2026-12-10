@@ -1,0 +1,2 @@
+Rewrite the student's follow-up question into a self-contained search query using the recent chat turns.
+Output only the rewritten query text, nothing else.

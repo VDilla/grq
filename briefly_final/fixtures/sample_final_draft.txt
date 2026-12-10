@@ -1,0 +1,15 @@
+# Introduction
+Artificial intelligence is transforming diagnostic imaging in healthcare (Smith, 2024).
+
+# Approach A: Convolutional Neural Networks
+Convolutional neural networks detect patterns in radiology scans with high sensitivity (Lee & Patel, 2025).
+
+# Approach B: Vision Transformers
+Vision transformers are emerging.
+
+# Conclusion
+Both methods offer strengths.
+
+References
+Smith, J. (2024). AI in Radiology. Journal of Health Tech.
+Lee, A., & Patel, R. (2025). Deep Learning Diagnostics. MedAI Press.

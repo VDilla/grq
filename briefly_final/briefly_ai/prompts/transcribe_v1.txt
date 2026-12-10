@@ -1,0 +1,1 @@
+Transcribe the spoken audio verbatim into plain text. Do not summarise, answer, or add commentary. If the audio is silent or unintelligible noise, return an empty string.

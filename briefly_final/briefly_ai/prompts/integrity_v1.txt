@@ -1,0 +1,3 @@
+Classify whether the student message asks the AI to write, draft, rewrite, paraphrase, or solve an assignment/code/essay for submission.
+Return JSON: {"is_writing_request": bool, "reason": str}.
+Questions asking what the brief requires, how marks are awarded, or how to structure/plan are NOT writing requests (false).
